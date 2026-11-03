@@ -1,0 +1,15 @@
+{
+  "geprueft_am": "2026-11-03",
+  "quelle": "../Quellen/2026-10-15-obligatorische-elektronische-rechnung.pdf",
+  "seiten": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "methode": "Original-PDF mit Poppler (Seite 1) und PyMuPDF (alle Seiten) gerendert und visuell geprüft; Markdown zusätzlich vollständig unabhängig gelesen und mit dem Seitenextrakt verglichen.",
+  "ergebnis": "Briefkopf und Inhaltsverzeichnis, Gliederung, Randnummern 1 bis 29, Seitenfortsetzungen, UStAE-Änderungsgruppen 1 bis 4 sowie Anwendungs- und Schlussbestimmungen vollständig übernommen.",
+  "seitenfortsetzungen": [
+    "Randnummer 10: Seite 3 auf 4",
+    "Randnummer 19: Seite 5 auf 6",
+    "Randnummer 29, Änderungszitat 2 b aa: Seite 8 auf 9",
+    "Randnummer 29, Änderungsgruppe 4 a: Seite 9 auf 10"
+  ],
+  "korrektur": "Zusätzlicher Leerraum bei BMF- Schreiben aus dem PDF-Zeilenumbruch in Rn. 1 und der Anwendungsregelung im Konverter beseitigt; Quellenwortlaut unverändert.",
+  "darstellungsgrenzen": "PDF-Fettdruck und Unterstreichungen werden nicht vollständig reproduziert. Wiederholtes Behördenlogo nur einmal als unverändertes extrahiertes Bild eingebunden. Amtliche Seitenlabels bleiben im Fließtext sichtbar."
+}

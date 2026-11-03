@@ -1,6 +1,6 @@
 # PDF-Archiv
 
-**52 PDFs in Markdown umgewandelt · 0 PDFs unbearbeitet.**
+**53 PDFs in Markdown umgewandelt · 0 PDFs unbearbeitet.**
 
 | Ordner | Bedeutung |
 | --- | --- |
@@ -9,6 +9,7 @@
 
 ## Abgeschlossene Fassungen
 
+- [Stand_2026-11-03](<02_In_Markdown_umgewandelt/Stand_2026-11-03/README.md>): 1 Original-PDFs mit Links zu Markdown-Volltexten und Prüfberichten.
 - [Stand_2026-09-09](<02_In_Markdown_umgewandelt/Stand_2026-09-09/README.md>): 52 Original-PDFs mit Links zu Markdown-Volltexten und Prüfberichten.
 
 ## Versionierung und Bearbeitungsstatus

@@ -1,0 +1,20 @@
+{
+  "abgerufen_am": "2026-11-03T23:36:23.5515000+01:00",
+  "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Umsatzsteuer/Umsatzsteuer-Anwendungserlass/2026-10-15-obligatorische-elektronische-rechnung.pdf?__blob=publicationFile&v=2",
+  "status_code": 200,
+  "content_type": "application/pdf;charset=UTF-8",
+  "bytes": 205130,
+  "sha256_pdf": "af65d13f4d06bec52c425a0a021b2526f5acaa70a8c8b8fc628d9785547b12e6",
+  "byteidentisch_zum_eingang": true,
+  "hinweis": "web.run meldete 503 Service Unavailable; der direkte Abruf per PowerShell Invoke-WebRequest war erfolgreich.",
+  "begleitseite": {
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Umsatzsteuer/Umsatzsteuer-Anwendungserlass/2026-10-15-obligatorische-elektronische-rechnung.html",
+    "abgerufen_am": "2026-11-03T23:36:33.6767757+01:00",
+    "status_code": 200,
+    "datei": "BMF_Begleitseite.html",
+    "sha256": "284fca1647635224e8830a7fb82bc1c9a5d386ab1dbf40f5ae623d53b1486bc9"
+  },
+  "lokale_pdf": "2026-10-15-obligatorische-elektronische-rechnung.pdf",
+  "umfang_pdf_seiten": 10,
+  "pruefgrenze": "Amtliche Herkunft und Byteidentität dieses Einzelschreibens. Keine Prüfung späterer Änderungen oder einer aktuellen UStAE-Gesamtfassung."
+}

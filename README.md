@@ -4,13 +4,13 @@
 
 **Claude-Skill:** [Installation und Verwendung](Werkzeuge/Claude_Skill/README.md) · [Skill-ZIP](dist/steuerrecht-recherche.zip). Der Skill unterstützt Recherche über Supabase und direkt aus diesem GitHub-Repository.
 
-**60 Dokumente: 52 PDF-Dokumente (3.401 Seiten) und 8 Webkopien. Erfassung/Quellenprüfung: 09.09.2026 bis 14.09.2026.**
+**61 Dokumente: 53 PDF-Dokumente (3.411 Seiten) und 8 Webkopien. Erfassung/Quellenprüfung: 09.09.2026 bis 03.11.2026.**
 
 Das Git-Repository enthält die registrierten Quellen, unveränderten Originaldateien, Prüfberichte, Werkzeuge und Anleitungen. Lokale Python-Umgebungen, heruntergeladene Modelle, erzeugte Suchindizes und Exportpakete werden nicht versioniert. Die [Recherche-Anleitung](Werkzeuge/Recherche/README.md) beschreibt die lokale Einrichtung; die [Cloud-Anleitung](Werkzeuge/Recherche/cloud/READMECloudSetup.md) beschreibt Supabase. Zugangsdaten werden separat eingerichtet. Git erhält die ursprünglichen Dateibytes einschließlich der Zeilenenden, damit die registrierten SHA-256-Prüfsummen gültig bleiben.
 
 Die registrierten Quellen sind in Markdown umgewandelt und gegen die bereitgestellten Dateien geprüft. Die Original-PDFs liegen unverändert im [versionierten PDF-Archiv](PDF_Archiv/README.md). Dort sind Bearbeitungsstatus, PDF und zugehöriger Markdown-Volltext direkt verknüpft. Neue PDFs kommen in [01_Unbearbeitet](PDF_Archiv/01_Unbearbeitet/README.md). Zu jedem Dokument gehören Quellen und nachvollziehbare Prüfberichte. Änderungsstand, Umfang und Einschränkungen des Quellenabgleichs stehen im jeweiligen Dokument. Das Datum des Stand-Ordners bezeichnet die Erfassung beziehungsweise Quellenprüfung und bestätigt für sich allein keine aktuelle amtliche Gesamtfassung.
 
-**Bearbeitungsstatus:** 60 in Markdown umgewandelt; unbearbeitete PDFs: 0; unbearbeitete Webquellen: 0.
+**Bearbeitungsstatus:** 61 in Markdown umgewandelt; unbearbeitete PDFs: 0; unbearbeitete Webquellen: 0.
 
 Unveränderte Textkopien von Webseiten liegen im [Web-Archiv](Web_Archiv/README.md). Die dortigen Prüfberichte unterscheiden die vollständige Übertragung der gelieferten Kopie von der Vollständigkeit und Aktualität der amtlichen Gesamtfassung.
 
@@ -82,6 +82,14 @@ Die drei BMF-Schreiben bleiben als vollständige Einzeldokumente erhalten. Das G
 | [GoBD-Grundschreiben vom 28.11.2019](<Rechtsgebiete/Steuerrecht/Verwaltungsanweisungen/GoBD/Stand_2026-09-09/2019-11-28-GoBD.md>) | 44 |
 | [GoBD-Änderung vom 11.03.2024](<Rechtsgebiete/Steuerrecht/Verwaltungsanweisungen/GoBD/Stand_2026-09-09/2024-03-11-aenderung-gobd.md>) | 9 |
 | [Zweite GoBD-Änderung vom 14.07.2025](<Rechtsgebiete/Steuerrecht/Verwaltungsanweisungen/GoBD/Stand_2026-09-09/2025-07-14-GoBD-2-aenderung.md>) | 4 |
+
+## Weitere BMF-Schreiben
+
+Die Schreiben werden als eigenständige Originaldokumente archiviert. Ihr Quellenstand und der Umfang des amtlichen Abgleichs stehen im jeweiligen Prüfnachweis; Änderungen werden nicht stillschweigend in andere Fassungen eingearbeitet.
+
+| Dokument | PDF-Seiten | Quellenstand | Quelle | Prüfnachweis |
+| --- | ---: | --- | --- | --- |
+| [Einführung der obligatorischen elektronischen Rechnung bei Umsätzen zwischen inländischen Unternehmern ab dem 1. Januar 2025 – Ergänzende Regelungen vom 15.10.2026](<Rechtsgebiete/Steuerrecht/Verwaltungsanweisungen/E_Rechnung/Stand_2026-11-03/2026-10-15-obligatorische-elektronische-rechnung.md>) | 10 | BMF-Schreiben vom 15.10.2026; Ergänzende Regelungen zur obligatorischen E-Rechnung; eigenständiges, nicht konsolidiertes Schreiben.; Amtlicher BMF-Download am 03.11.2026 byteidentisch zur bereitgestellten PDF. | [Quelle](<https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Umsatzsteuer/Umsatzsteuer-Anwendungserlass/2026-10-15-obligatorische-elektronische-rechnung.html>) | [Prüfbericht](<Rechtsgebiete/Steuerrecht/Verwaltungsanweisungen/E_Rechnung/Stand_2026-11-03/Pruefung/Pruefbericht.md>) |
 
 ## Verwaltungsanweisungen und Verordnungen aus Webkopien
 

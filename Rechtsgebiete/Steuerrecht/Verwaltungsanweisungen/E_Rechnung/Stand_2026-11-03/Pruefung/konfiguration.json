@@ -1,0 +1,23 @@
+{
+  "kuerzel": "E-Rechnung BMF 15.10.2026",
+  "titel": "Einführung der obligatorischen elektronischen Rechnung bei Umsätzen zwischen inländischen Unternehmern ab dem 1. Januar 2025 – Ergänzende Regelungen vom 15.10.2026",
+  "rechtsgebiet": "Steuerrecht / Verwaltungsanweisungen / E-Rechnung",
+  "typ": "BMF-Schreiben",
+  "markdown_datei": "2026-10-15-obligatorische-elektronische-rechnung.md",
+  "lokale_pdf": "2026-10-15-obligatorische-elektronische-rechnung.pdf",
+  "pdf_seiten": 10,
+  "quellenabgleich": "2026-11-03",
+  "schreiben_vom": "2026-10-15",
+  "geschaeftszeichen": "III C 5 - S 7287-a/00019/021/017",
+  "dokumentnummer": "COO.7005.100.3.15923106",
+  "stand": [
+    "BMF-Schreiben vom 15.10.2026; Ergänzende Regelungen zur obligatorischen E-Rechnung; eigenständiges, nicht konsolidiertes Schreiben.",
+    "Amtlicher BMF-Download am 03.11.2026 byteidentisch zur bereitgestellten PDF."
+  ],
+  "quelle_url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Umsatzsteuer/Umsatzsteuer-Anwendungserlass/2026-10-15-obligatorische-elektronische-rechnung.html",
+  "quelle_html": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Umsatzsteuer/Umsatzsteuer-Anwendungserlass/2026-10-15-obligatorische-elektronische-rechnung.html",
+  "quelle_pdf": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Umsatzsteuer/Umsatzsteuer-Anwendungserlass/2026-10-15-obligatorische-elektronische-rechnung.pdf?__blob=publicationFile&v=2",
+  "sha256_lokale_pdf": "af65d13f4d06bec52c425a0a021b2526f5acaa70a8c8b8fc628d9785547b12e6",
+  "sha256_amtliche_pdf": "af65d13f4d06bec52c425a0a021b2526f5acaa70a8c8b8fc628d9785547b12e6",
+  "pdf_identisch_amtliche_quelle": true
+}

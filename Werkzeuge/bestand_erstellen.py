@@ -10,12 +10,23 @@ def md_link(label,target):
  label=str(label).replace('\\','\\\\').replace('|','\\|').replace('[','\\[').replace(']','\\]')
  return f'[{label}](<{target}>)'
 ARCHIV=json.loads((ROOT/'PDF_Archiv/Archivregister.json').read_text(encoding='utf-8'))
-ARCHIVSTAND=[e for e in ARCHIV['eintraege'] if e['archivversion']=='Stand_'+DATE]
-def original_fuer(quelle):
+ARCHIVEINTRAEGE=ARCHIV['eintraege']
+assert all(e['status']=='in_markdown_umgewandelt' for e in ARCHIVEINTRAEGE), 'Nicht abgeschlossene PDF im Archivregister'
+assert len(ARCHIVEINTRAEGE)==len({e['pdf'] for e in ARCHIVEINTRAEGE}), 'Doppelte PDF im Archivregister'
+assert len(ARCHIVEINTRAEGE)==len({e['markdown'] for e in ARCHIVEINTRAEGE}), 'Doppelte Markdown-Zuordnung im PDF-Archivregister'
+ARCHIV_NACH_MARKDOWN={e['markdown']:e for e in ARCHIVEINTRAEGE}
+def original_fuer(quelle,markdown):
  digest=hashlib.sha256(quelle.read_bytes()).hexdigest()
- matches=[e for e in ARCHIVSTAND if e['sha256_pdf']==digest]
- assert len(matches)==1, 'Original-PDF nicht eindeutig im Archivregister: '+str(quelle)
- path=ROOT/matches[0]['pdf']
+ md_path=markdown.relative_to(ROOT).as_posix()
+ entry=ARCHIV_NACH_MARKDOWN.get(md_path)
+ assert entry is not None, 'Markdown fehlt im PDF-Archivregister: '+md_path
+ assert entry['sha256_pdf']==digest, 'PDF-Quellenkopie weicht vom Archivregister ab: '+str(quelle)
+ assert entry['sha256_markdown']==hashlib.sha256(markdown.read_bytes()).hexdigest(), 'Markdown weicht vom PDF-Archivregister ab: '+md_path
+ assert entry['archivversion']=='Stand_'+entry['quellenabgleich'], 'Archivversion und Quellenabgleich weichen ab: '+md_path
+ date.fromisoformat(entry['quellenabgleich'])
+ path=ROOT/entry['pdf']
+ assert path.is_relative_to(ROOT/'PDF_Archiv/02_In_Markdown_umgewandelt'/entry['archivversion'])
+ assert path.name==entry['urspruenglicher_dateiname'], 'Originaldateiname verändert: '+str(path)
  assert path.is_file() and hashlib.sha256(path.read_bytes()).hexdigest()==digest
  return path
 items=[]
@@ -27,20 +38,29 @@ for top in ['Rechtsgebiete']:
   assert source.exists() and md.exists()
   check=json.loads((config.parent/'Vollstaendigkeitspruefung.json').read_text(encoding='utf-8'))
   assert check['sha256_markdown']==hashlib.sha256(md.read_bytes()).hexdigest()
-  original=original_fuer(source)
+  for result in ('pruefung_erfolgreich','alle_textbloecke_identisch','alle_linkziele_vorhanden'):
+   if result in check:
+    assert check[result] is True, 'Vollständigkeitsprüfung nicht erfolgreich: '+str(config)
+  if 'sha256_pdf' in check:
+   assert check['sha256_pdf']==hashlib.sha256(source.read_bytes()).hexdigest()
+  original=original_fuer(source,md)
   items.append({'kuerzel':c['kuerzel'],'titel':c['titel'],'bereich':c['rechtsgebiet'],'typ':c.get('typ','Gesetz/Verordnung'),'original_pdf':original.relative_to(ROOT).as_posix(),'pdf_seiten':c['pdf_seiten'],'markdown':md.relative_to(ROOT).as_posix(),'quellenabgleich':c['quellenabgleich'],'quellenstand':c['stand'],'quelle':c.get('quelle_html',c['quelle_url']),'sha256_original_pdf':hashlib.sha256(source.read_bytes()).hexdigest(),'sha256_markdown':check['sha256_markdown'],'pruefbericht':(config.parent/'Pruefbericht.md').relative_to(ROOT).as_posix()})
 ustg=ROOT/'Rechtsgebiete/Steuerrecht/Gesetze/Umsatzsteuer/UStG/Stand_2026-09-09'
-ustg_original=original_fuer(ustg/'Quellen/UStG.pdf')
+ustg_original=original_fuer(ustg/'Quellen/UStG.pdf',ustg/'UStG.md')
 items.append({'kuerzel':'UStG','titel':'Umsatzsteuergesetz','bereich':'Steuerrecht / Umsatzsteuer','typ':'Gesetz/Verordnung','original_pdf':ustg_original.relative_to(ROOT).as_posix(),'pdf_seiten':98,'markdown':(ustg/'UStG.md').relative_to(ROOT).as_posix(),'quellenabgleich':DATE,'quellenstand':['Zuletzt geändert durch Art. 5 G v. 29.6.2026 I Nr. 197'],'quelle':'https://www.gesetze-im-internet.de/ustg_1980/BJNR119530979.html','sha256_original_pdf':hashlib.sha256(ustg_original.read_bytes()).hexdigest(),'sha256_markdown':hashlib.sha256((ustg/'UStG.md').read_bytes()).hexdigest(),'pruefbericht':(ustg/'Pruefung/Pruefbericht.md').relative_to(ROOT).as_posix()})
 gobd=ROOT/'Rechtsgebiete/Steuerrecht/Verwaltungsanweisungen/GoBD/Stand_2026-09-09'
 for name,title,pages in [('2019-11-28-GoBD','GoBD-Grundschreiben vom 28.11.2019',44),('2024-03-11-aenderung-gobd','GoBD-Änderung vom 11.03.2024',9),('2025-07-14-GoBD-2-aenderung','Zweite GoBD-Änderung vom 14.07.2025',4)]:
- md=gobd/(name+'.md');source=original_fuer(gobd/'Quellen'/(name+'.pdf'));assert md.is_file() and source.is_file()
+ md=gobd/(name+'.md');source=original_fuer(gobd/'Quellen'/(name+'.pdf'),md);assert md.is_file() and source.is_file()
  items.append({'kuerzel':title,'titel':title,'bereich':'Steuerrecht / Verwaltungsanweisungen / GoBD','typ':'BMF-Schreiben','original_pdf':source.relative_to(ROOT).as_posix(),'pdf_seiten':pages,'markdown':md.relative_to(ROOT).as_posix(),'quellenabgleich':DATE,'quellenstand':[name[:10]],'quelle':'Siehe Quellenmanifest und Prüfbericht im GoBD-Standordner','sha256_original_pdf':hashlib.sha256(source.read_bytes()).hexdigest(),'sha256_markdown':hashlib.sha256(md.read_bytes()).hexdigest(),'pruefbericht':(gobd/'README.md').relative_to(ROOT).as_posix()})
-assert {x['original_pdf'] for x in items}=={e['pdf'] for e in ARCHIVSTAND},'Archiv und Markdown-Bestand stimmen nicht überein'
+assert {x['original_pdf'] for x in items}=={e['pdf'] for e in ARCHIVEINTRAEGE},'Archiv und Markdown-Bestand stimmen nicht überein'
 assert len(items)==len({x['original_pdf'] for x in items})
 for item in items:
+ entry=ARCHIV_NACH_MARKDOWN[item['markdown']]
+ assert item['original_pdf']==entry['pdf'] and item['quellenabgleich']==entry['quellenabgleich'], 'Quellenzuordnung weicht vom PDF-Archivregister ab: '+item['markdown']
+ assert item['pdf_seiten']==entry['pdf_seiten'], 'PDF-Seitenzahl weicht vom Archivregister ab: '+item['markdown']
+ assert item['pruefbericht']==entry['pruefbericht'] and (ROOT/item['pruefbericht']).is_file(), 'Prüfbericht fehlt oder weicht ab: '+item['markdown']
  item['bearbeitungsstatus']='in_markdown_umgewandelt'
- item['pdf_archivversion']='Stand_'+DATE
+ item['pdf_archivversion']=entry['archivversion']
  item['original_dateiname']=Path(item['original_pdf']).name
 web_register=ROOT/'Web_Archiv/Archivregister.json'
 if web_register.is_file():
@@ -101,7 +121,17 @@ for group in ['Steuerrecht','Weitere Rechtsgebiete']:
  parts.append('\n'.join(rows))
 parts.append('## GoBD: Verwaltungsanweisungen')
 parts.append('Die drei BMF-Schreiben bleiben als vollständige Einzeldokumente erhalten. Das Grundschreiben und seine beiden Änderungen werden nicht zu einer eigenständig konsolidierten Fassung vermischt. Die jüngste im Quellenabgleich gefundene Änderung datiert vom 14.07.2025. Der eingeschränkte Onlineabgleich des Grundschreibens von 2019 ist in der [GoBD-Dokumentation](Rechtsgebiete/Steuerrecht/Verwaltungsanweisungen/GoBD/Stand_2026-09-09/README.md) erläutert.')
-parts.append('\n'.join(['| Dokument | PDF-Seiten |','| --- | ---: |',*[f'| {md_link(x["titel"],x["markdown"])} | {x["pdf_seiten"]} |' for x in items if x['typ']=='BMF-Schreiben']]))
+parts.append('\n'.join(['| Dokument | PDF-Seiten |','| --- | ---: |',*[f'| {md_link(x["titel"],x["markdown"])} | {x["pdf_seiten"]} |' for x in items if x['typ']=='BMF-Schreiben' and x['bereich']=='Steuerrecht / Verwaltungsanweisungen / GoBD']]))
+bmf_items=[x for x in items if x['typ']=='BMF-Schreiben' and x['bereich']!='Steuerrecht / Verwaltungsanweisungen / GoBD']
+if bmf_items:
+ parts.append('## Weitere BMF-Schreiben')
+ parts.append('Die Schreiben werden als eigenständige Originaldokumente archiviert. Ihr Quellenstand und der Umfang des amtlichen Abgleichs stehen im jeweiligen Prüfnachweis; Änderungen werden nicht stillschweigend in andere Fassungen eingearbeitet.')
+ rows=['| Dokument | PDF-Seiten | Quellenstand | Quelle | Prüfnachweis |','| --- | ---: | --- | --- | --- |']
+ for x in bmf_items:
+  stand='; '.join(x['quellenstand']).replace('|','\\|')
+  source=md_link('Quelle',x['quelle']) if x['quelle'].startswith(('https://','http://')) else x['quelle'].replace('|','\\|')
+  rows.append(f'| {md_link(x["titel"],x["markdown"])} | {x["pdf_seiten"]} | {stand} | {source} | {md_link("Prüfbericht",x["pruefbericht"])} |')
+ parts.append('\n'.join(rows))
 web_items=[x for x in items if x['typ'].endswith('(Webkopie)') and not x['typ'].startswith('Rechtsprechung')]
 if web_items:
  parts.append('## Verwaltungsanweisungen und Verordnungen aus Webkopien' if any(not x['typ'].startswith('Verwaltungsanweisung') for x in web_items) else '## Verwaltungsanweisungen aus Webkopien')

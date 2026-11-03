@@ -1,13 +1,34 @@
 {
-  "quellenabgleich": "2026-09-14",
-  "dokumente": 60,
-  "pdf_dokumente": 52,
+  "quellenabgleich": "2026-11-03",
+  "dokumente": 61,
+  "pdf_dokumente": 53,
   "webkopien": 8,
-  "pdf_seiten_gesamt": 3401,
+  "pdf_seiten_gesamt": 3411,
   "originaldateien_unveraendert": true,
   "unbearbeitete_pdfs": [],
   "unbearbeitete_webquellen": [],
   "eintraege": [
+    {
+      "kuerzel": "E-Rechnung BMF 15.10.2026",
+      "titel": "Einführung der obligatorischen elektronischen Rechnung bei Umsätzen zwischen inländischen Unternehmern ab dem 1. Januar 2025 – Ergänzende Regelungen vom 15.10.2026",
+      "bereich": "Steuerrecht / Verwaltungsanweisungen / E-Rechnung",
+      "typ": "BMF-Schreiben",
+      "original_pdf": "PDF_Archiv/02_In_Markdown_umgewandelt/Stand_2026-11-03/Steuerrecht/Verwaltungsanweisungen/E_Rechnung/2026-10-15-obligatorische-elektronische-rechnung.pdf",
+      "pdf_seiten": 10,
+      "markdown": "Rechtsgebiete/Steuerrecht/Verwaltungsanweisungen/E_Rechnung/Stand_2026-11-03/2026-10-15-obligatorische-elektronische-rechnung.md",
+      "quellenabgleich": "2026-11-03",
+      "quellenstand": [
+        "BMF-Schreiben vom 15.10.2026; Ergänzende Regelungen zur obligatorischen E-Rechnung; eigenständiges, nicht konsolidiertes Schreiben.",
+        "Amtlicher BMF-Download am 03.11.2026 byteidentisch zur bereitgestellten PDF."
+      ],
+      "quelle": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Umsatzsteuer/Umsatzsteuer-Anwendungserlass/2026-10-15-obligatorische-elektronische-rechnung.html",
+      "sha256_original_pdf": "af65d13f4d06bec52c425a0a021b2526f5acaa70a8c8b8fc628d9785547b12e6",
+      "sha256_markdown": "da30ec4da177925fa412d3807c1e4abfce3adf27f02d7b819d243172dc893832",
+      "pruefbericht": "Rechtsgebiete/Steuerrecht/Verwaltungsanweisungen/E_Rechnung/Stand_2026-11-03/Pruefung/Pruefbericht.md",
+      "bearbeitungsstatus": "in_markdown_umgewandelt",
+      "pdf_archivversion": "Stand_2026-11-03",
+      "original_dateiname": "2026-10-15-obligatorische-elektronische-rechnung.pdf"
+    },
     {
       "kuerzel": "GoBD-Grundschreiben vom 28.11.2019",
       "titel": "GoBD-Grundschreiben vom 28.11.2019",
