@@ -1,8 +1,8 @@
 {
-  "quellenabgleich": "2026-11-03",
-  "dokumente": 61,
+  "quellenabgleich": "2026-12-03",
+  "dokumente": 62,
   "pdf_dokumente": 53,
-  "webkopien": 8,
+  "webkopien": 9,
   "pdf_seiten_gesamt": 3411,
   "originaldateien_unveraendert": true,
   "unbearbeitete_pdfs": [],
@@ -1197,6 +1197,30 @@
       "bearbeitungsstatus": "in_markdown_umgewandelt",
       "archivversion": "Stand_2026-09-09",
       "vollstaendigkeit": "Alle bereitgestellten Sachtextzeilen vollständig übernommen; 983 Fußnoten eindeutig verlinkt. Formularseiten der Anlage 1 nur als Platzhalterzeilen in der Kopie; abgeflachte Tabellen bleiben Textzeilen. Standabgleich mit dem BMF-Änderungsschreiben vom 2.7.2026, kein Wortlautvergleich mit einer amtlichen Gesamtfassung."
+    },
+    {
+      "kuerzel": "E-Rechnung BMF 15.10.2024",
+      "titel": "Ausstellung von Rechnungen nach § 14 UStG; Einführung der obligatorischen elektronischen Rechnung bei Umsätzen zwischen inländischen Unternehmern ab dem 1. Januar 2025 (BMF-Schreiben vom 15.10.2024)",
+      "bereich": "Steuerrecht / Verwaltungsanweisungen / E-Rechnung",
+      "typ": "Verwaltungsanweisung (Webkopie)",
+      "original_quelle": "Web_Archiv/02_In_Markdown_umgewandelt/Stand_2026-12-03/Steuerrecht/Verwaltungsanweisungen/E_Rechnung/2024-10-15-einfuehrung-e-rechnung-nwb-kopie.txt",
+      "original_dateiname": "2024-10-15-einfuehrung-e-rechnung-nwb-kopie.txt",
+      "quellformat": "Webkopie (TXT)",
+      "markdown": "Rechtsgebiete/Steuerrecht/Verwaltungsanweisungen/E_Rechnung/Stand_2026-12-03/2024-10-15-obligatorische-elektronische-rechnung.md",
+      "pruefbericht": "Rechtsgebiete/Steuerrecht/Verwaltungsanweisungen/E_Rechnung/Stand_2026-12-03/Pruefung/Pruefbericht.md",
+      "quellenabgleich": "2026-12-03",
+      "erfasst_am": "2026-12-03",
+      "quellenstand": [
+        "Webkopie aus der NWB-Datenbank (NWB KAAAJ-68891): BMF-Schreiben vom 15.10.2024, III C 2 - S 7287-a/23/10001 :007, BStBl 2024 I S. 1320; Originalschreiben, nicht konsolidiert.",
+        "Geändert bzw. ergänzt durch BMF-Schreiben vom 15.10.2025 (III C 2 - S 7287-a/00019/007/243, BStBl I 2025 S. 1806) und ergänzt durch BMF-Schreiben vom 15.10.2026; diese Änderungen sind nicht eingearbeitet.",
+        "Kein amtlicher Wortlautvergleich: Die BMF-Website war aus der Erfassungsumgebung am 03.12.2026 nicht abrufbar. Randnummernfolge 1 bis 68 und Gliederung innerhalb der Kopie geprüft; die Zuordnung der Rn. 48, 51, 55 bis 59 und 62 bis 65 stimmt mit den Zitaten im archivierten UStAE (Stand 02.06.2026) und im BMF-Schreiben vom 15.10.2026 überein."
+      ],
+      "quelle": "Vom Nutzer bereitgestellte Textkopie aus der NWB-Datenbank (NWB KAAAJ-68891); im Chat als 685e2607-attachment.txt übergeben, Ausgangs-URL nicht mitkopiert. Amtliche Fundstelle: BStBl 2024 I S. 1320.",
+      "sha256_original_quelle": "9788f99909ea58f1a0f212ab8b1dea0fcf8bd147458a2ecd3414f3f859ade3cf",
+      "sha256_markdown": "fb6d0ea1dfb004327bdde5cc18bfcd736f8b7c8971739b8ddf6bc9065d2a3f23",
+      "bearbeitungsstatus": "in_markdown_umgewandelt",
+      "archivversion": "Stand_2026-12-03",
+      "vollstaendigkeit": "Alle 197 nichtleeren Quellzeilen vollständig und zeichengetreu übertragen; 68 Randnummern und 28 Gliederungsüberschriften mit Sprungmarken. Die Kopie enthält Rn. 1 bis 68 mit 28 Gliederungsüberschriften, einen Fundstellenkopf der Datenbank, zwei Seitenelemente der Webseite („Anzeige“, „Warum sehen Sie Werbung?“) und den Fundstellennachweis; Seitenelemente und Nachweis sind gekennzeichnet und nicht Teil des Schreibens. Aufzählungszeichen und Gliederungsbuchstaben fehlen in der Kopie; in Rn. 8 fehlen die Buchstaben, auf die Rn. 8, 19 und 21 verweisen. Sie werden nicht ergänzt. Briefkopf und Inhaltsübersicht sind in der Kopie nicht enthalten."
     },
     {
       "kuerzel": "EStR 2012 / EStH 2025",

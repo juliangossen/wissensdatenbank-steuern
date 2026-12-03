@@ -4,6 +4,7 @@ Hier liegen die registrierten Originalkopien von Webseiten nach Erfassung bezieh
 
 | Erfassung / Quellenprüfung | In Markdown umgewandelt | Übersicht |
 | --- | ---: | --- |
+| 03.12.2026 | 1 | [Stand_2026-12-03](<Stand_2026-12-03/README.md>) |
 | 14.09.2026 | 2 | [Stand_2026-09-14](<Stand_2026-09-14/README.md>) |
 | 09.09.2026 | 6 | [Stand_2026-09-09](<Stand_2026-09-09/README.md>) |
 
