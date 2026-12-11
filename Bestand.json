@@ -1,8 +1,8 @@
 {
-  "quellenabgleich": "2026-12-03",
-  "dokumente": 62,
+  "quellenabgleich": "2026-12-11",
+  "dokumente": 63,
   "pdf_dokumente": 53,
-  "webkopien": 9,
+  "webkopien": 10,
   "pdf_seiten_gesamt": 3411,
   "originaldateien_unveraendert": true,
   "unbearbeitete_pdfs": [],
@@ -1105,6 +1105,30 @@
       "bearbeitungsstatus": "in_markdown_umgewandelt",
       "pdf_archivversion": "Stand_2026-09-09",
       "original_dateiname": "EGBGB.pdf"
+    },
+    {
+      "kuerzel": "BFH V R 4/24",
+      "titel": "BFH V R 4/24 vom 16.07.2026: EuGH-Vorlage zur Steuerpflicht der Vermietung von Flächen zum Abstellen von Fahrzeugen im Rahmen eines Automarktes",
+      "bereich": "Steuerrecht / Rechtsprechung / Umsatzsteuer / BFH",
+      "typ": "Rechtsprechung (Webkopie)",
+      "original_quelle": "Web_Archiv/02_In_Markdown_umgewandelt/Stand_2026-12-11/Steuerrecht/Rechtsprechung/Umsatzsteuer/BFH/V_R_4_24/STRE202610220.html",
+      "original_dateiname": "STRE202610220.html",
+      "quellformat": "Amtliche BFH-Webseite (HTML)",
+      "markdown": "Rechtsgebiete/Steuerrecht/Rechtsprechung/Umsatzsteuer/BFH/V_R_4_24/Stand_2026-12-11/V_R_4_24.md",
+      "pruefbericht": "Rechtsgebiete/Steuerrecht/Rechtsprechung/Umsatzsteuer/BFH/V_R_4_24/Stand_2026-12-11/Pruefung/Pruefbericht.md",
+      "quellenabgleich": "2026-12-11",
+      "erfasst_am": "2026-12-11",
+      "quellenstand": [
+        "BFH, EuGH-Vorlage (Beschluss) vom 16.07.2026, V R 4/24, ECLI:DE:BFH:2026:VE.160726.VR4.24.0; amtliche Veröffentlichung vom 26.11.2026 in der BFH-Entscheidungsdatenbank (STRE202610220), am 11.12.2026 gesichert.",
+        "Druckfassung DStR 2026, 2837 (Heft 49/2026, S. 2837 bis 2841): Randnummern 1 bis 43 und Seitenumbrüche anhand vom Nutzer bereitgestellter Fotos abgeglichen; kein vollständiger Wortlautvergleich der Druckfassung.",
+        "Vorlagebeschluss, Revisionsverfahren bis zur Entscheidung des EuGH ausgesetzt; spätere Verfahrensschritte sind nicht erfasst."
+      ],
+      "quelle": "https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE202610220/",
+      "sha256_original_quelle": "bbc111976ac04909e16ae0bea899178189826eb4f2a96157dbf1f0432ff61767",
+      "sha256_markdown": "4d9cc730577071406f74103943a2afd935a84c35ca820a3e6558a7dd414b373c",
+      "bearbeitungsstatus": "in_markdown_umgewandelt",
+      "archivversion": "Stand_2026-12-11",
+      "vollstaendigkeit": "Alle 78 Textabsätze der amtlichen Seite (Kopfangaben, Leitsätze, Tenor, Tatbestand und Entscheidungsgründe einschließlich 16 Absätzen zitierter Normtexte) vollständig und zeichengetreu übertragen; 43 Randnummern mit Sprungmarken. Wortfolge mit der amtlichen PDF-Ausgabe derselben Seite ohne Abweichung abgeglichen. Randnummern und Seitenumbrüche der Druckfassung DStR 2026, 2837 anhand vom Nutzer bereitgestellter Fotos abgeglichen; der Text der Druckfassung ist nicht übernommen."
     },
     {
       "kuerzel": "BFH V R 6/12",

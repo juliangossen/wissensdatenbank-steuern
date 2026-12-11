@@ -235,6 +235,31 @@
       "quelle": "Vom Nutzer bereitgestellte Textkopie aus der NWB-Datenbank (NWB KAAAJ-68891); im Chat als 685e2607-attachment.txt übergeben, Ausgangs-URL nicht mitkopiert. Amtliche Fundstelle: BStBl 2024 I S. 1320.",
       "vollstaendigkeit": "Alle 197 nichtleeren Quellzeilen vollständig und zeichengetreu übertragen; 68 Randnummern und 28 Gliederungsüberschriften mit Sprungmarken. Die Kopie enthält Rn. 1 bis 68 mit 28 Gliederungsüberschriften, einen Fundstellenkopf der Datenbank, zwei Seitenelemente der Webseite („Anzeige“, „Warum sehen Sie Werbung?“) und den Fundstellennachweis; Seitenelemente und Nachweis sind gekennzeichnet und nicht Teil des Schreibens. Aufzählungszeichen und Gliederungsbuchstaben fehlen in der Kopie; in Rn. 8 fehlen die Buchstaben, auf die Rn. 8, 19 und 21 verweisen. Sie werden nicht ergänzt. Briefkopf und Inhaltsübersicht sind in der Kopie nicht enthalten.",
       "randnummern": 68
+    },
+    {
+      "dokument": "BFH V R 4/24 vom 16.07.2026: EuGH-Vorlage zur Steuerpflicht der Vermietung von Flächen zum Abstellen von Fahrzeugen im Rahmen eines Automarktes",
+      "kuerzel": "BFH V R 4/24",
+      "bereich": "Steuerrecht / Rechtsprechung / Umsatzsteuer / BFH",
+      "typ": "Rechtsprechung (Webkopie)",
+      "urspruenglicher_dateiname": "STRE202610220.html",
+      "status": "in_markdown_umgewandelt",
+      "archivversion": "Stand_2026-12-11",
+      "erfasst_am": "2026-12-11",
+      "quellenabgleich": "2026-12-11",
+      "quellenstand": [
+        "BFH, EuGH-Vorlage (Beschluss) vom 16.07.2026, V R 4/24, ECLI:DE:BFH:2026:VE.160726.VR4.24.0; amtliche Veröffentlichung vom 26.11.2026 in der BFH-Entscheidungsdatenbank (STRE202610220), am 11.12.2026 gesichert.",
+        "Druckfassung DStR 2026, 2837 (Heft 49/2026, S. 2837 bis 2841): Randnummern 1 bis 43 und Seitenumbrüche anhand vom Nutzer bereitgestellter Fotos abgeglichen; kein vollständiger Wortlautvergleich der Druckfassung.",
+        "Vorlagebeschluss, Revisionsverfahren bis zur Entscheidung des EuGH ausgesetzt; spätere Verfahrensschritte sind nicht erfasst."
+      ],
+      "quellformat": "Amtliche BFH-Webseite (HTML)",
+      "original_quelle": "Web_Archiv/02_In_Markdown_umgewandelt/Stand_2026-12-11/Steuerrecht/Rechtsprechung/Umsatzsteuer/BFH/V_R_4_24/STRE202610220.html",
+      "markdown": "Rechtsgebiete/Steuerrecht/Rechtsprechung/Umsatzsteuer/BFH/V_R_4_24/Stand_2026-12-11/V_R_4_24.md",
+      "pruefbericht": "Rechtsgebiete/Steuerrecht/Rechtsprechung/Umsatzsteuer/BFH/V_R_4_24/Stand_2026-12-11/Pruefung/Pruefbericht.md",
+      "sha256_original_quelle": "bbc111976ac04909e16ae0bea899178189826eb4f2a96157dbf1f0432ff61767",
+      "sha256_markdown": "4d9cc730577071406f74103943a2afd935a84c35ca820a3e6558a7dd414b373c",
+      "quelle": "https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE202610220/",
+      "vollstaendigkeit": "Alle 78 Textabsätze der amtlichen Seite (Kopfangaben, Leitsätze, Tenor, Tatbestand und Entscheidungsgründe einschließlich 16 Absätzen zitierter Normtexte) vollständig und zeichengetreu übertragen; 43 Randnummern mit Sprungmarken. Wortfolge mit der amtlichen PDF-Ausgabe derselben Seite ohne Abweichung abgeglichen. Randnummern und Seitenumbrüche der Druckfassung DStR 2026, 2837 anhand vom Nutzer bereitgestellter Fotos abgeglichen; der Text der Druckfassung ist nicht übernommen.",
+      "randnummern": 43
     }
   ]
 }

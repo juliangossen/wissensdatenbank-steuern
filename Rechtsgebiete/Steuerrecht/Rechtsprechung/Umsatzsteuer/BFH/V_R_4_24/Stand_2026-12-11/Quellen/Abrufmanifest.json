@@ -1,0 +1,34 @@
+[
+  {
+    "document_id": "STRE202610220",
+    "aktenzeichen": "V R 4/24",
+    "entscheidungsart": "EuGH-Vorlage (Beschluss)",
+    "entscheidungsdatum": "2026-07-16",
+    "veroeffentlicht_am": "2026-11-26",
+    "veroeffentlichung_beleg": "Entscheidungsliste der BFH-Datenbank (Entscheidungen online), Abruf am 11.12.2026: Veröffentlichung 26.11.2026, V. Senat, Entscheidung vom 16.07.2026, V R 4/24.",
+    "ecli": "ECLI:DE:BFH:2026:VE.160726.VR4.24.0",
+    "rolle": "Originalquelle des Markdown-Volltexts",
+    "request_url": "https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE202610220/",
+    "retrieved_at_utc": "2026-12-11T14:12:07Z",
+    "http_status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "file": "STRE202610220.html",
+    "size_bytes": 76170,
+    "sha256": "bbc111976ac04909e16ae0bea899178189826eb4f2a96157dbf1f0432ff61767"
+  },
+  {
+    "document_id": "STRE202610220",
+    "aktenzeichen": "V R 4/24",
+    "rolle": "Amtlicher Vergleichsbeleg: PDF-Ausgabe derselben Entscheidungsseite",
+    "request_url": "https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/pdf/STRE202610220?type=1646225765",
+    "retrieved_at_utc": "2026-12-11T14:12:08Z",
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "file": "STRE202610220.pdf",
+    "size_bytes": 69505,
+    "sha256": "718908e1b0ef950cd90980b8cf3b954f8fe2d52f59d20d22749c173eb7ce31c3",
+    "pdf_seiten": 7,
+    "pdf_erzeugt": "2026-11-26T10:02:58+01:00",
+    "pdf_erzeuger": "wkhtmltopdf 0.12.6.1"
+  }
+]
