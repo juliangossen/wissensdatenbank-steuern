@@ -1,0 +1,780 @@
+{
+  "pruefung_erfolgreich": true,
+  "sha256_original_quelle": "bbc111976ac04909e16ae0bea899178189826eb4f2a96157dbf1f0432ff61767",
+  "sha256_markdown": "4d9cc730577071406f74103943a2afd935a84c35ca820a3e6558a7dd414b373c",
+  "sha256_pdf_vergleich": "718908e1b0ef950cd90980b8cf3b954f8fe2d52f59d20d22749c173eb7ce31c3",
+  "textabsaetze": 78,
+  "absaetze": [
+    {
+      "nr": 1,
+      "element": "h1",
+      "rolle": "titel",
+      "abschnitt": null,
+      "rn": null,
+      "zitat": false,
+      "zeichen": 40
+    },
+    {
+      "nr": 2,
+      "element": "p",
+      "rolle": "gegenstand",
+      "abschnitt": null,
+      "rn": null,
+      "zitat": false,
+      "zeichen": 114
+    },
+    {
+      "nr": 3,
+      "element": "p",
+      "rolle": "ecli",
+      "abschnitt": null,
+      "rn": null,
+      "zitat": false,
+      "zeichen": 35
+    },
+    {
+      "nr": 4,
+      "element": "p",
+      "rolle": "spruchkoerper",
+      "abschnitt": null,
+      "rn": null,
+      "zitat": false,
+      "zeichen": 12
+    },
+    {
+      "nr": 5,
+      "element": "p",
+      "rolle": "normen",
+      "abschnitt": null,
+      "rn": null,
+      "zitat": false,
+      "zeichen": 258
+    },
+    {
+      "nr": 6,
+      "element": "p",
+      "rolle": "vorinstanz",
+      "abschnitt": null,
+      "rn": null,
+      "zitat": false,
+      "zeichen": 54
+    },
+    {
+      "nr": 7,
+      "element": "h2",
+      "rolle": "abschnitt",
+      "abschnitt": "Leitsätze",
+      "rn": null,
+      "zitat": false,
+      "zeichen": 9
+    },
+    {
+      "nr": 8,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Leitsätze",
+      "rn": null,
+      "zitat": false,
+      "zeichen": 216
+    },
+    {
+      "nr": 9,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Leitsätze",
+      "rn": null,
+      "zitat": false,
+      "zeichen": 356
+    },
+    {
+      "nr": 10,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Leitsätze",
+      "rn": null,
+      "zitat": false,
+      "zeichen": 289
+    },
+    {
+      "nr": 11,
+      "element": "h2",
+      "rolle": "abschnitt",
+      "abschnitt": "Tenor",
+      "rn": null,
+      "zitat": false,
+      "zeichen": 5
+    },
+    {
+      "nr": 12,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Tenor",
+      "rn": null,
+      "zitat": false,
+      "zeichen": 291
+    },
+    {
+      "nr": 13,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Tenor",
+      "rn": null,
+      "zitat": false,
+      "zeichen": 356
+    },
+    {
+      "nr": 14,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Tenor",
+      "rn": null,
+      "zitat": false,
+      "zeichen": 289
+    },
+    {
+      "nr": 15,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Tenor",
+      "rn": null,
+      "zitat": false,
+      "zeichen": 95
+    },
+    {
+      "nr": 16,
+      "element": "h2",
+      "rolle": "abschnitt",
+      "abschnitt": "Tatbestand",
+      "rn": null,
+      "zitat": false,
+      "zeichen": 10
+    },
+    {
+      "nr": 17,
+      "element": "h3",
+      "rolle": "teil",
+      "abschnitt": "Tatbestand",
+      "rn": null,
+      "zitat": false,
+      "zeichen": 2
+    },
+    {
+      "nr": 18,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Tatbestand",
+      "rn": 1,
+      "zitat": false,
+      "zeichen": 1104
+    },
+    {
+      "nr": 19,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Tatbestand",
+      "rn": 2,
+      "zitat": false,
+      "zeichen": 1138
+    },
+    {
+      "nr": 20,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Tatbestand",
+      "rn": 3,
+      "zitat": false,
+      "zeichen": 555
+    },
+    {
+      "nr": 21,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Tatbestand",
+      "rn": 4,
+      "zitat": false,
+      "zeichen": 454
+    },
+    {
+      "nr": 22,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Tatbestand",
+      "rn": 5,
+      "zitat": false,
+      "zeichen": 150
+    },
+    {
+      "nr": 23,
+      "element": "h2",
+      "rolle": "abschnitt",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": null,
+      "zitat": false,
+      "zeichen": 19
+    },
+    {
+      "nr": 24,
+      "element": "h3",
+      "rolle": "teil",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": null,
+      "zitat": false,
+      "zeichen": 3
+    },
+    {
+      "nr": 25,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 6,
+      "zitat": false,
+      "zeichen": 232
+    },
+    {
+      "nr": 26,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 7,
+      "zitat": false,
+      "zeichen": 21
+    },
+    {
+      "nr": 27,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 8,
+      "zitat": false,
+      "zeichen": 14
+    },
+    {
+      "nr": 28,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 9,
+      "zitat": false,
+      "zeichen": 44
+    },
+    {
+      "nr": 29,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 9,
+      "zitat": true,
+      "zeichen": 53
+    },
+    {
+      "nr": 30,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 9,
+      "zitat": true,
+      "zeichen": 3
+    },
+    {
+      "nr": 31,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 9,
+      "zitat": true,
+      "zeichen": 118
+    },
+    {
+      "nr": 32,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 10,
+      "zitat": false,
+      "zeichen": 160
+    },
+    {
+      "nr": 33,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 10,
+      "zitat": true,
+      "zeichen": 66
+    },
+    {
+      "nr": 34,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 10,
+      "zitat": true,
+      "zeichen": 3
+    },
+    {
+      "nr": 35,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 10,
+      "zitat": true,
+      "zeichen": 47
+    },
+    {
+      "nr": 36,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 10,
+      "zitat": true,
+      "zeichen": 90
+    },
+    {
+      "nr": 37,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 10,
+      "zitat": true,
+      "zeichen": 3
+    },
+    {
+      "nr": 38,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 10,
+      "zitat": true,
+      "zeichen": 59
+    },
+    {
+      "nr": 39,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 10,
+      "zitat": true,
+      "zeichen": 3
+    },
+    {
+      "nr": 40,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 10,
+      "zitat": true,
+      "zeichen": 99
+    },
+    {
+      "nr": 41,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 11,
+      "zitat": false,
+      "zeichen": 19
+    },
+    {
+      "nr": 42,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 12,
+      "zitat": false,
+      "zeichen": 124
+    },
+    {
+      "nr": 43,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 12,
+      "zitat": true,
+      "zeichen": 55
+    },
+    {
+      "nr": 44,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 12,
+      "zitat": true,
+      "zeichen": 133
+    },
+    {
+      "nr": 45,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 13,
+      "zitat": false,
+      "zeichen": 43
+    },
+    {
+      "nr": 46,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 13,
+      "zitat": true,
+      "zeichen": 67
+    },
+    {
+      "nr": 47,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 13,
+      "zitat": true,
+      "zeichen": 3
+    },
+    {
+      "nr": 48,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 13,
+      "zitat": true,
+      "zeichen": 63
+    },
+    {
+      "nr": 49,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 14,
+      "zitat": false,
+      "zeichen": 118
+    },
+    {
+      "nr": 50,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 15,
+      "zitat": false,
+      "zeichen": 36
+    },
+    {
+      "nr": 51,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 16,
+      "zitat": false,
+      "zeichen": 404
+    },
+    {
+      "nr": 52,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 17,
+      "zitat": false,
+      "zeichen": 528
+    },
+    {
+      "nr": 53,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 18,
+      "zitat": false,
+      "zeichen": 520
+    },
+    {
+      "nr": 54,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 19,
+      "zitat": false,
+      "zeichen": 1110
+    },
+    {
+      "nr": 55,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 20,
+      "zitat": false,
+      "zeichen": 26
+    },
+    {
+      "nr": 56,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 21,
+      "zitat": false,
+      "zeichen": 425
+    },
+    {
+      "nr": 57,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 22,
+      "zitat": false,
+      "zeichen": 1501
+    },
+    {
+      "nr": 58,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 23,
+      "zitat": false,
+      "zeichen": 834
+    },
+    {
+      "nr": 59,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 24,
+      "zitat": false,
+      "zeichen": 560
+    },
+    {
+      "nr": 60,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 25,
+      "zitat": false,
+      "zeichen": 1673
+    },
+    {
+      "nr": 61,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 26,
+      "zitat": false,
+      "zeichen": 1489
+    },
+    {
+      "nr": 62,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 27,
+      "zitat": false,
+      "zeichen": 928
+    },
+    {
+      "nr": 63,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 28,
+      "zitat": false,
+      "zeichen": 27
+    },
+    {
+      "nr": 64,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 29,
+      "zitat": false,
+      "zeichen": 289
+    },
+    {
+      "nr": 65,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 30,
+      "zitat": false,
+      "zeichen": 1564
+    },
+    {
+      "nr": 66,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 31,
+      "zitat": false,
+      "zeichen": 345
+    },
+    {
+      "nr": 67,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 32,
+      "zitat": false,
+      "zeichen": 1072
+    },
+    {
+      "nr": 68,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 33,
+      "zitat": false,
+      "zeichen": 78
+    },
+    {
+      "nr": 69,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 34,
+      "zitat": false,
+      "zeichen": 958
+    },
+    {
+      "nr": 70,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 35,
+      "zitat": false,
+      "zeichen": 1764
+    },
+    {
+      "nr": 71,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 36,
+      "zitat": false,
+      "zeichen": 813
+    },
+    {
+      "nr": 72,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 37,
+      "zitat": false,
+      "zeichen": 438
+    },
+    {
+      "nr": 73,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 38,
+      "zitat": false,
+      "zeichen": 29
+    },
+    {
+      "nr": 74,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 39,
+      "zitat": false,
+      "zeichen": 868
+    },
+    {
+      "nr": 75,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 40,
+      "zitat": false,
+      "zeichen": 30
+    },
+    {
+      "nr": 76,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 41,
+      "zitat": false,
+      "zeichen": 67
+    },
+    {
+      "nr": 77,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 42,
+      "zitat": false,
+      "zeichen": 23
+    },
+    {
+      "nr": 78,
+      "element": "p",
+      "rolle": "absatz",
+      "abschnitt": "Entscheidungsgründe",
+      "rn": 43,
+      "zitat": false,
+      "zeichen": 103
+    }
+  ],
+  "randnummern": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43
+  ],
+  "pdf_abgleich": {
+    "werkzeug": "pdftotext -layout (Poppler)",
+    "woerter_html": 3602,
+    "woerter_pdf": 3602,
+    "abweichungen": 0,
+    "nur_in_der_pdf": [
+      "Seitenfuß „Seite N von 7“ (7)",
+      "Quellenhinweis „Quelle: www.bundesfinanzhof.de“ (1)"
+    ],
+    "methode": "Wortfolge aller Textabsätze einschließlich der Randnummern gegen die PDF-Textausgabe; Seitenfüße und Quellenhinweis der PDF ausgenommen, Zeilenumbrüche nach Bindestrichen beidseitig zusammengeführt."
+  },
+  "parserpruefung": {
+    "parser_version": "registered-provisions-v5",
+    "dokumentkennung": "bfh-v-r-4-24",
+    "fundstellen_und_dokumentteile": 53,
+    "randnummern_einzeln_abrufbar": 43,
+    "dateien_im_standordner": 8
+  },
+  "druckfassung": {
+    "fundstelle": "DStR 2026, 2837",
+    "abgleich": "Pruefung/DStR_Abgleich.json"
+  },
+  "methode": "Entscheidungsbereich der archivierten HTML-Seite in Dokumentreihenfolge; jeder Textabsatz (h1, h2, h3, p) genau einmal zwischen Herkunftsmarkern, sichtbarer Text nach Rücklesen zeichenidentisch zum Quelltext (Leerraumfolgen zusammengefasst); kein Text außerhalb der Absätze; Kopfangaben, Abschnitte und Randnummernfolge gegen den erwarteten Aufbau geprüft; Wortfolge gegen die amtliche PDF-Ausgabe geprüft; Abrufbarkeit jeder Randnummer mit dem Rechercheparser geprüft.",
+  "einschraenkung": "Erfasst ist der Vorlagebeschluss in der amtlichen Fassung der BFH-Entscheidungsdatenbank (veröffentlicht am 26.11.2026). Spätere Verfahrensschritte, insbesondere Aktenzeichen und Entscheidung des EuGH sowie die Fortsetzung des Revisionsverfahrens, sind nicht erfasst. Die Druckfassung DStR 2026, 2837 wurde nur hinsichtlich Randnummern, Seitenumbrüchen und Kopfangaben abgeglichen; ihr Text ist nicht übernommen."
+}

@@ -13,6 +13,7 @@ Die archivierten Fassungen lassen sich aus ihren vorhandenen Quellen reproduzier
 - [BFH-Textimport vom 14.09.2026](BFH_Import_2026-09-14/README.md) dokumentiert die Urteile V R 6/12 und V R 7/12, die zeichengetreue Übernahme der gelieferten Kopien und ihre amtlichen Vergleichsbelege.
 - [E-Rechnung: BMF-Schreiben vom 15.10.2026](../Rechtsgebiete/Steuerrecht/Verwaltungsanweisungen/E_Rechnung/Stand_2026-11-03/README.md) enthält den am 03.11.2026 geprüften Volltext und einen Offline-Konverter mit blockweiser Markdown-Prüfung sowie unabhängigem PDF-Textabgleich.
 - [E-Rechnung: BMF-Schreiben vom 15.10.2024](E_Rechnung_Import_2026-12-03/README.md) dokumentiert die zeilengetreue Übernahme der am 03.12.2026 gelieferten Textkopie aus der NWB-Datenbank mit Zitatabgleich im Bestand und Parserprüfung jeder Randnummer.
+- [BFH-Import vom 11.12.2026](BFH_Import_2026-12-11/README.md) dokumentiert die EuGH-Vorlage V R 4/24 aus der amtlichen BFH-Veröffentlichung mit Absatzprüfung, PDF-Wortfolgenabgleich und Randnummernabgleich zur Druckfassung DStR 2026, 2837.
 
 Voraussetzungen: Python 3, `markdown-it-py` und Poppler (`pdftotext`). Die GoBD-Werkzeuge verwenden zusätzlich die in ihrem Prüfbericht genannten PDF-Bibliotheken. Die UTF-8-Kodierung der Markdown-Dateien bleibt erhalten.
 

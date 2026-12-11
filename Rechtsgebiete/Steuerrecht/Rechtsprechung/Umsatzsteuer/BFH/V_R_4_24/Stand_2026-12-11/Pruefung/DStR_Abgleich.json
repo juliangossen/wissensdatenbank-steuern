@@ -1,0 +1,207 @@
+{
+  "fundstelle": "DStR 2026, 2837",
+  "heft": "DStR 49/2026",
+  "seiten": [
+    2837,
+    2838,
+    2839,
+    2840,
+    2841
+  ],
+  "erhebung": "Manuell abgelesen am 11.12.2026 aus fünf vom Nutzer im Chat bereitgestellten Fotos der Druckausgabe (IMG_4346 bis IMG_4350, je eine Seite). Die Fotos sind wegen der Rechte des Verlags nicht im öffentlichen Repository abgelegt; Größe und SHA-256 der im Chat übergebenen Dateien sind festgehalten. Die App des Nutzers kann die Fotos vor dem Hochladen verkleinert haben.",
+  "fotos": [
+    {
+      "name": "IMG_4346.jpeg",
+      "seite": 2837,
+      "bytes": 669412,
+      "sha256": "6eabddda0880235d5bba6a2f7ef77cd039f3f74de75aa65d50715f9ab01921aa"
+    },
+    {
+      "name": "IMG_4347.jpeg",
+      "seite": 2838,
+      "bytes": 897901,
+      "sha256": "f5c396c757ab3001cd1feee7a20e804b85d00a74c8547d8f24673cd8578182cc"
+    },
+    {
+      "name": "IMG_4348.jpeg",
+      "seite": 2839,
+      "bytes": 640701,
+      "sha256": "9374f62fb4a1251ae9ea8bdb582e4a8c136b0e14522523404f384f699619090f"
+    },
+    {
+      "name": "IMG_4349.jpeg",
+      "seite": 2840,
+      "bytes": 659231,
+      "sha256": "7db0418f1de7b1a99ccac9ec87463cf105e2fe2825c5bb49f2e7b7a69fdb3693"
+    },
+    {
+      "name": "IMG_4350.jpeg",
+      "seite": 2841,
+      "bytes": 596408,
+      "sha256": "47896ee8174e28fa8fe972af0a50e82563f6e1ebeb8b4dad07d32888b102e568"
+    }
+  ],
+  "angaben_der_druckfassung": {
+    "rubrik": "Steuerrecht, Rechtsprechung, Umsatzsteuer",
+    "entscheidungsart": "Beschluss",
+    "entscheidungsdatum": "2026-07-16",
+    "aktenzeichen": "V R 4/24",
+    "vorinstanz": "FG München vom 30.01.2024, 5 K 1078/23, mit Fundstelle DStRE 2025, 26",
+    "leitsaetze": "Die beiden Vorlagefragen, inhaltsgleich mit den amtlichen Leitsätzen"
+  },
+  "seitenkonkordanz": [
+    {
+      "seite": 2837,
+      "beginn": "Titel, Leitsätze, Tenor",
+      "randnummern": [
+        1,
+        2,
+        3
+      ],
+      "fortsetzung_von_rn": null
+    },
+    {
+      "seite": 2838,
+      "beginn": null,
+      "randnummern": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "fortsetzung_von_rn": 3
+    },
+    {
+      "seite": 2839,
+      "beginn": null,
+      "randnummern": [
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "fortsetzung_von_rn": 22
+    },
+    {
+      "seite": 2840,
+      "beginn": null,
+      "randnummern": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "fortsetzung_von_rn": null
+    },
+    {
+      "seite": 2841,
+      "beginn": null,
+      "randnummern": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "fortsetzung_von_rn": 36
+    }
+  ],
+  "randnummernabgleich": "Für jede Randnummer 1 bis 43 wurde der Textanfang der Druckfassung mit dem Anfang der amtlichen Randnummer verglichen. Zählung, Reihenfolge und Zuordnung stimmen überein.",
+  "beobachtete_abweichungen_der_druckfassung": [
+    "Einleitungssatz der Leitsätze gekürzt; im Tenor ersetzt ein Verweis auf die Leitsätze die ausgeschriebenen Vorlagefragen.",
+    "Rn. 9 und Rn. 12: Die zitierten Normtexte (Art. 2 Abs. 1 Buchst. c MwStSystRL, § 1 Abs. 1 Nr. 1 Satz 1 UStG) sind durch Auslassungszeichen ersetzt.",
+    "Durchgehend Abkürzungen und Zitierweise der Zeitschrift, zum Beispiel iSv, S., iVm, u.a., ggf. sowie Rn. statt Rz; Datumsangaben ohne führende Null; Gedankenstriche statt der doppelten geschützten Bindestriche.",
+    "Entscheidungszitate umgestellt und um Parallelfundstellen ergänzt (DStR, DStRE, MwStR, BeckRS).",
+    "Rn. 1: seinen Pkw statt seinen Personenkraftwagen (Pkw); Rn. 3: nur die Abkürzung FA ohne die ausgeschriebene Bezeichnung Finanzamt.",
+    "Bezeichnungen Sachverhalt und Gründe statt Tatbestand und Entscheidungsgründe; zwölf redaktionelle Zwischenüberschriften der Zeitschrift.",
+    "Vorinstanz um die Fundstelle DStRE 2025, 26 ergänzt."
+  ],
+  "redaktionelle_zwischenueberschriften_vor_rn": [
+    16,
+    17,
+    18,
+    19,
+    21,
+    23,
+    25,
+    27,
+    30,
+    31,
+    33,
+    35
+  ],
+  "nicht_uebernommene_inhalte_der_fotos": [
+    "Seite 2837, linke Spalte: Schluss einer vorangehenden Entscheidung (Rn. 32 bis 36 zu Verfahrensrüge, Verzicht auf mündliche Verhandlung und Kostenentscheidung); Anfang und Aktenzeichen sind nicht fotografiert.",
+    "Seite 2841: Beginn des BFH-Urteils vom 02.07.2026, V R 27/24 (ermäßigter Steuersatz bei Kuratierung und Durchführung einer Ausstellung durch eine gemeinnützige Körperschaft) mit Leitsatz, Tenor und Rn. 1 bis 4, unvollständig.",
+    "Ränder der angrenzenden Seiten 2836 und 2842."
+  ],
+  "grenze": "Kein vollständiger Wortlautvergleich der Druckfassung. Abgeglichen sind Randnummern, Seitenumbrüche und Kopfangaben; der Text der Druckfassung ist nicht Bestandteil der Wissensdatenbank.",
+  "randnummer_zu_seite": {
+    "1": 2837,
+    "2": 2837,
+    "3": 2837,
+    "4": 2838,
+    "5": 2838,
+    "6": 2838,
+    "7": 2838,
+    "8": 2838,
+    "9": 2838,
+    "10": 2838,
+    "11": 2838,
+    "12": 2838,
+    "13": 2838,
+    "14": 2838,
+    "15": 2838,
+    "16": 2838,
+    "17": 2838,
+    "18": 2838,
+    "19": 2838,
+    "20": 2838,
+    "21": 2838,
+    "22": 2838,
+    "23": 2839,
+    "24": 2839,
+    "25": 2839,
+    "26": 2839,
+    "27": 2839,
+    "28": 2840,
+    "29": 2840,
+    "30": 2840,
+    "31": 2840,
+    "32": 2840,
+    "33": 2840,
+    "34": 2840,
+    "35": 2840,
+    "36": 2840,
+    "37": 2841,
+    "38": 2841,
+    "39": 2841,
+    "40": 2841,
+    "41": 2841,
+    "42": 2841,
+    "43": 2841
+  }
+}
